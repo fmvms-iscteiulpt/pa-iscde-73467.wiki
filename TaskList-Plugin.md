@@ -10,6 +10,7 @@ After the "taskextension" has been added, multiple "tasktags" elements can be cr
 The element "tasktag" has two attributes:
 * "tagname" - the plugin will search the workspace files comments for this particular name and create a task for it, it is case sensitive.
 * "tagdescription" - this description will be used as a tooltip text for the tasktag you created.
+
 After the extension has at least one "tasktag" to look for, it will populate the table with tasks with that "tagname".
 
 # Example
