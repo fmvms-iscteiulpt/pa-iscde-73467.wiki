@@ -4,12 +4,12 @@ This plugin supports a TaskList view containing a table with all the tasks found
 
 # How to use
 
-First the plugin needs to be added to the run configuration, also the "taskextension" extension needs to be added to the MANIFEST.MF extension tab. 
+First of all, in the MANIFEST.MF the plugin needs to be added to the dependencies tab, also the "taskextension" extension needs to be added to the extension tab and activate the plugin in your plug-ins tab in PIDESCO's run configurations (as well as pidesco, the java editor, and the project browser).
 After the "taskextension" has been added, multiple "tasktags" elements can be created which will be used to look for the tasks you personally want. To create new "tasktags" simply right-click on the extension and select new -> tasktag.
 The element "tasktag" has two attributes:
 * "tagname" - the plugin will search the workspace files comments for this particular name and create a task for it, it is case sensitive.
 * "tagdescription" - this description will be used as a tooltip text for the tasktag you created.
-After the extension has at least one "tasktag" to look for, it will populate the table with the 
+After the extension has at least one "tasktag" to look for, it will populate the table with tasks with that "tagname".
 
 # Example
 
