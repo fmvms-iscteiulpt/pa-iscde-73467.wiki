@@ -23,7 +23,8 @@ The image bellow describes the extension tab:
 ![](https://i.imgur.com/33AZbOd.png)
 
 In the next image we can see all the tasks found in the workspace files with the specified "tagnames" and populated in a table. If one of the tasks is doubleClicked with the mouse then it will open the file where the task is located. There are also buttons on the top of the table which can be used to only show the selected tag in the table, for example, if the tag "FIXME" is clicked then the table will only show "FIXME" tasks.
-Note: there are no tasks "CLEAN" because there weren't found any comments with that "tagname". 
+
+Note: there are no tasks "CLEAN" and "IMPORTANT" because there weren't found any comments with that "tagname". 
 
 ![](https://i.imgur.com/0hz7KSR.png)
 
