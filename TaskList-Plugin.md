@@ -1,6 +1,6 @@
 # Introduction
 
-This plugin supports a TaskList view containing a table with all the tasks found in the workspace files.
+This plugin supports a TaskList view containing a table with all the tasks found in the workspace files. There can be multiple types of tasks, and these are also user defined, which means everyone can choose the task tags the plugin will look for in the files, for example "FIXME", "IMPORTANT", "RED", etc.
 
 # How to use
 
